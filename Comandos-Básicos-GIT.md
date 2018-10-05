@@ -4,3 +4,4 @@
 * git commit -a -m "**MENSAJE**" -> Comentario hecho para el repositorio
 * git push -> Sirve para subir los cambios
 * [git pull] -> Sirve para clonar un repositorio
+* pwd -> Da la ubicación de donde estas
