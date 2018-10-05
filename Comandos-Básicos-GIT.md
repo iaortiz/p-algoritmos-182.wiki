@@ -1,3 +1,4 @@
+## Comandos Git
 * git clone -> Sirve para clonar un repositorio
 * git add .-> Agrega todos los cambios
 * git commit -a -m "**MENSAJE**" -> Comentario hecho para el repositorio
