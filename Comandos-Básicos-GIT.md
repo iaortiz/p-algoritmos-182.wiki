@@ -6,5 +6,5 @@
 * [git pull] -> Sirve para clonar un repositorio
 * pwd -> Da la ubicación de donde estas
 
-        p-algoritmos-182/Imagen1.png
+<img src="https://github.com/iaortiz/p-algoritmos-182/raw/master/Imagen1.png">
       
